@@ -127,6 +127,7 @@ Divergent runs DAPS, a production system that pairs in-house AI generative desig
 - Mature ($2.3B, growth stage); use as the additive-based production benchmark, not an SPC entry.
 
 ## Traction and signals
+- 2026-11-24: Named with Anduril Rocket Motor Systems and Williams International as contributors on Raytheon's Navy SLCM-N development OTA; no value or work split disclosed [src-20261124-4256ab]
 - 2026-11-05: Lukas Czinger: 300+ SKUs from one Torrance facility with no tooling changes; 25+ defense programs in ~3 years, multiple airframes per day incl. Tomahawk; second factory ~10x the first, factories 3-5 planned; $700M+ R&D over six years before revenue [src-20261105-a3f404]
 - 2026-10-14: ~30 active programs with 15 primes [src-20261014-47f64b]
 - 2026-10-02: Long Beach 400,000 sq ft, capacity 30,000 airframes/yr; >$1B raised; works with Lockheed Skunk Works [src-20261002-b0cee5]

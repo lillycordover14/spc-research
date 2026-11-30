@@ -83,6 +83,8 @@ Nox Metals is a Detroit (YC S25) metals service center rebuilt as an owner-opera
 - Net: metals-supply layer, owner-operator, but closer to a fast service center than a new kind of plant. SPC passed Oct 2026 as too early; the test for the next round is whether automation plus speed earns a margin premium over the 15-25% GM service-center norm.
 
 ## Traction and signals
+- 2026-11-29: Hengsperger on X: instant quotes and fast orders now live for aluminum plate, aluminum bar, Inconel bar and stainless bar; polling sheet, titanium or specialty plate next; site lists Ferndale, MI and mill certs included [src-20261129-496380]
+- 2026-10-15: The Hopium essay quotes Hengsperger: raw metal with certs in 24 hours, 'Not Saas. We don't sell software. We sell metal.' [src-20261015-0154f2]
 - 2026-10-09: 75,000 sq ft facility outside Detroit (moved in ~8 weeks prior); ~250-300 customers; nesting system Factos [src-20261009-404b9b]
 - 2026-03-25: Auto-nesting at quote; LinkedIn/X bring ~30-40% of leads [src-20260325-5b68db]
 - 2026-10-22 — YC page lists team size 52 and 44 open roles across Detroit, Los Angeles and San Francisco (Chief of Staff $150-225K, MTS $90-180K); aluminum plate and block live, steel/tube/sheet planned [src-20261022-2aabbe]

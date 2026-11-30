@@ -136,9 +136,11 @@ Machina Labs (LA, founded 2019) runs software-defined factories that form, machi
 Tension for the thesis: hybrid model. Lockheed and Toyota on the cap table want cells and capacity, not just parts. Whether more value sits in running the plant or shipping the cell is still open.
 
 ## Traction and signals
+- 2026-11-29: Mehr on X: RoboCraftsman runs 4 trades autonomously from design, self-calibrates, is 'qualified' and makes missile structures, crewed aircraft, drones and car bodies [src-20261129-3020b5]
 - 2026-11-19: Mehr on X: defense team broke ground on a new 'massive factory' on the other side of the country; details to come [src-20261119-be29b4]
 - 2026-11-18: Mehr (Grace Gong): equipment debt-financed only against contracts, equity funds capability; 6-7 months of one-offs plus up to 2 years qualification; a prime can spend $20M to qualify one part; sells final parts to Toyota and Lockheed rather than selling the system [src-20261118-849f6b]
 - 2026-11-12: Mehr on 22Astronauts: RoboCraftsman cells reprogrammable from aircraft to missile parts same day; factory concept of 200-400 cells; defense and automotive named as current markets; no new customer, contract or facility figures [src-20261112-0de08b]
+- 2026-11-11: Mehr at Deep Tech Week: in-house CAM; process data every 4 ms feeds world models; 5 locations incl. two US factories (110,000 sq ft total) and two edge deployments on military bases; next site ~250,000 sq ft for defense; first international facility in the Gulf region next year [src-20261111-1616de]
 - 2026-08-22: Mehr: new ~200,000 sq ft programmable facility to be announced Q4 2026 [src-20260822-53d33e]
 - 2026-06-22: RoboCraftsman cell serial #19 in build [src-20260622-7846f9]
 - 2026-03-20: Series C $124M; Facility 3 250,000 sq ft for thousands of missile airframes/yr; ~70 staff to 240 in 18 months; equipment debt ~2-3% over prime [src-20260320-1361e2]

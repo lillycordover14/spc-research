@@ -75,6 +75,8 @@ sources:
 - src-20261108-1c76b6
 - src-20261116-435881
 - src-20261123-3e5859
+- src-20261124-ae7ced
+- src-20261125-887226
 data_quality: grokbot producers deep dive 2026-10-23
 updated: '2026-10-23'
 ---

@@ -112,6 +112,7 @@ Belosic argues "software first" is a VC trap, which is the counterpoint to the s
 - 2026-11-18: Belosic on POWERS Pod: ~800 people, ~$200M annual revenue, 7-8 locations; ~$75-80M revenue and ~300 people at Series A; growing ~100% y/y; customers pay a premium for speed; preferred machines bought out through 2027; 13-month power upgrade in Nevada; lease-to-parts record under 30 days; two acquisitions in progress [src-20261118-0c766f]
 - 2026-11-01: Belosic on X: 2026 'bigger than all the other years combined, and next year looks like a repeat' [src-20261101-41a70a]
 - 2026-10-23: FABTECH: almost 800 employees; sites Reno, Arlington TX, Paris KY, Pittston PA; next southeast, Great Lakes, Las Vegas; typical lead time 3-5 days, Noon by Noon next-day; OEM runs a big part of growth [src-20261023-ff0b31]
+- 2026-10-15: The Hopium essay: DXF/DWG/STEP only, instant quotes up to 44x30 in., ~100 DFM checks, whole part treated as critical; 50M parts made with zero prints per Belosic [src-20261015-0154f2]
 - 2026-05-25: 32,000 orders in a month; 15-20% new customers monthly; growing ~100% y/y; +150,000 sq ft Reno [src-20260525-4a12ab]
 - 2026-05-19: Belosic: new large facility costs ~$50M; meets or beats China on ~20-25% of work [src-20260519-2d6ceb]
 - 2026-04-30: ~$140M revenue run rate, ~300,000 sq ft, serves 59.8% of Fortune 500 [src-20260430-9318cd]

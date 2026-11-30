@@ -111,6 +111,7 @@ updated: '2026-10-23'
 ## Why it fits the theme (or doesn't)
 
 ## Traction and signals
+- 2026-11-25: Third 52-ft Mirage autonomous surface vessel off the line in Austin (Saronic post quoted by Katherine Boyle) [src-20261125-e4f6d4]
 
 ## Economics (what we know)
 

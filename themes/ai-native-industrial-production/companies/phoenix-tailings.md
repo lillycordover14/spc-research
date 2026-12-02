@@ -73,6 +73,14 @@ sources:
 - src-20261128-715425
 - src-20261130-60f623
 - src-20261124-3d6021
+- src-20261201-f6da0e
+- src-20261201-1b4e2a
+- src-20261201-42c83a
+- src-20261202-fe3b95
+- src-20261201-8188cd
+- src-20261201-201c0c
+- src-20261201-574b40
+- src-20261201-89a2fa
 data_quality: auto-created stub from src-20251023-4f8da0; fill layer/model/what
 updated: '2026-10-28'
 ---

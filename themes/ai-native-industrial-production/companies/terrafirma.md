@@ -64,6 +64,12 @@ sources:
 - src-20261022-e216c8
 - src-20260728-c48435
 - src-20260909-524e7c
+- src-20261201-1c3924
+- src-20261201-30ac65
+- src-20261201-ffeacc
+- src-20261201-b19cc9
+- src-20261201-b79535
+- src-20261201-7db888
 data_quality: 'Identity: this is TerraFirma Inc (terrafirma.inc), Austin robotic earthworks, founded 2024 per its own PR (Harmonic had 2023). Searched for a metals/refining/manufacturing ''Terrafirma'' an investor might mean instead; none found. Other name collisions: TerraFirma Health (Harmonic), Terra Firma Capital Partners (UK PE firm), neither relevant. Valuation: Harmonic estimated $500M post; not disclosed, left null. Anduril/Hadrian/SpaceX/Base Power are angel individuals from those companies per the PR, not corporate investors [src-20260714-976329]. Headcount 38 is Harmonic.'
 updated: '2026-10-23'
 news_query: '"TerraFirma" (construction OR excavator OR autonomous OR robotics OR earthmoving) -PBA -basketball'

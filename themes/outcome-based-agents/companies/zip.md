@@ -285,6 +285,11 @@ sources:
 - src-20261202-8860f9
 - src-20261201-3d7f69
 - src-20261202-27ba75
+- src-20261201-456abb
+- src-20261203-b985ca
+- src-20261203-173f77
+- src-20261203-6bf998
+- src-20261202-63a6e8
 data_quality: Card filled 2026-10-28 by grokbot from AlphaSense batch 4 and filed sources; fields left null where sources do not state them. Company figures are company or press reported.
 updated: '2026-10-28'
 ---

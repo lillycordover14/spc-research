@@ -46,6 +46,10 @@ sources:
 - src-20261201-3430b6
 - src-20261201-5d19bd
 - src-20261201-e7a2d9
+- src-20261202-b971bc
+- src-20261202-e37e8e
+- src-20261201-eaf4c2
+- src-20261202-4f6644
 data_quality: 'created by grokbot for incumbents-vs-ai-native; threat view: Peer to Periodic/Radical'
 updated: '2026-10-22'
 ---

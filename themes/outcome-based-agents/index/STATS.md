@@ -1,10 +1,10 @@
-# Index stats — Outcome-based agents and agentic orchestration — 2026-12-03
+# Index stats — Outcome-based agents and agentic orchestration — 2026-12-04
 
-- sources: 5751  | companies: 115 | people: 0
+- sources: 5927  | companies: 115 | people: 0
 
 ## Sources by type
 - alphasense: 55
-- article: 5346
+- article: 5522
 - dataset: 5
 - filing: 17
 - market-research: 48
@@ -14,7 +14,7 @@
 
 ## Sources by status
 - summarized: 584
-- unread: 5167
+- unread: 5343
 
 ## Sources by layer
 - vertical-outcome: 276
@@ -40,18 +40,18 @@
 - status=tracking: 15
 
 ## Most-mentioned companies
-- pace: 421
-- clay: 345
-- harper: 342
-- crosby: 324
-- adaptive: 285
-- ada: 284
-- artisan: 262
-- zip: 262
-- notch: 259
-- ema: 249
-- tabs: 212
-- basis: 209
-- kestra: 150
-- elevenlabs: 126
-- sixfold: 114
+- pace: 434
+- clay: 355
+- harper: 352
+- crosby: 330
+- ada: 296
+- adaptive: 293
+- artisan: 271
+- zip: 271
+- notch: 268
+- ema: 261
+- tabs: 220
+- basis: 219
+- kestra: 152
+- elevenlabs: 130
+- sixfold: 119

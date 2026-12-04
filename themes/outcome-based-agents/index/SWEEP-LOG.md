@@ -2,6 +2,7 @@
 
 One line per run (newest first). If `new` is 0 for a week, feeds are broken or filters too tight: check watchlist/searches.yml.
 
+- 2026-12-04 21:19Z — new 176, dup 180, filtered 93, old 810, feeds ok/fail 85/5, sites 0 (fail 0), page fetch fails 73
 - 2026-12-03 14:57Z — new 161, dup 151, filtered 91, old 846, feeds ok/fail 85/5, sites 0 (fail 0), page fetch fails 71
 - 2026-12-02 10:43Z — new 181, dup 122, filtered 92, old 868, feeds ok/fail 86/4, sites 0 (fail 0), page fetch fails 63
 - 2026-12-01 01:26Z — new 154, dup 155, filtered 77, old 858, feeds ok/fail 85/5, sites 0 (fail 0), page fetch fails 71

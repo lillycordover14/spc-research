@@ -93,6 +93,8 @@ sources:
 - src-20261109-a750a2
 - src-20261116-b2a959
 - src-20261123-1b9444
+- src-20261203-bbd03d
+- src-20261204-3cefb7
 data_quality: Seed card from Harmonic, pulled 2026-10-26. Series A/B lead and amount from company posts [src-20260323-a0cbfc, src-20260904-a08d96]. Customers and pricing unverified.
 updated: '2026-10-26'
 ---

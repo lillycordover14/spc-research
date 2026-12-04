@@ -150,6 +150,10 @@ sources:
 - src-20261202-83c26c
 - src-20261203-c2865a
 - src-20261202-296da4
+- src-20261204-0eaee8
+- src-20261203-4b1d2f
+- src-20261204-72c178
+- src-20261203-26b4ee
 data_quality: Stub from src-20260310-e66bf3; what from the expert call, other fields n/v
 updated: '2026-10-27'
 ---

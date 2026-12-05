@@ -120,6 +120,8 @@ sources:
 - src-20261118-849f6b
 - src-20261119-be29b4
 - src-20261204-d32c55
+- src-20261205-cdc8a7
+- src-20261205-5cdebf
 data_quality: 'Hybrid: runs its own plants (2 in LA, each <100k sq ft) and sells/places RoboCraftsman cells. Series C $124M (Feb 2026) per press; lead and valuation undisclosed, Harmonic shows $333M post. Slide 8 ''$124M Series C'' is the round size, not valuation. Press release calls the 200k sq ft Intelligent Factory ''production-ready'' and the third facility, but Axios the same day says the site is still being negotiated (NM, TX, AL, Reno); treat as planned. Total raised $172.3M is Harmonic''s figure; press does not state it.'
 updated: '2026-10-22'
 ---

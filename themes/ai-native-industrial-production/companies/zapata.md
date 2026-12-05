@@ -120,6 +120,13 @@ sources:
 - src-20261201-efab3f
 - src-20261204-a6670c
 - src-20261204-a78d96
+- src-20261205-72ea78
+- src-20261204-258ed3
+- src-20261205-5c95da
+- src-20261204-266818
+- src-20261205-c2b755
+- src-20261205-4d8e00
+- src-20261203-98913c
 data_quality: auto-created stub from src-20241011-721c93; fill layer/model/what
 updated: '2026-10-27'
 ---

@@ -33,6 +33,7 @@ sources:
 - src-20261120-e0bf24
 - src-20261124-ea4941
 - src-20261118-dbfc0f
+- src-20261129-f3776d
 data_quality: auto-created stub from src-20260701-200036; fill layer/model/what
 updated: '2026-10-23'
 ---

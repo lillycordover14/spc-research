@@ -58,6 +58,7 @@ sources:
 - src-20261127-8e0fee
 - src-20261201-16e0fa
 - src-20261203-5e56b9
+- src-20261205-b426b8
 data_quality: auto-created stub from src-20260617-4dfb96; fill layer/model/what
 updated: '2026-10-23'
 ---

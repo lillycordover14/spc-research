@@ -89,6 +89,8 @@ sources:
 - src-20261205-93fbd3
 - src-20261205-272222
 - src-20261204-7f02da
+- src-20261206-af91f7
+- src-20261203-edbcad
 data_quality: auto-created stub from src-20261014-2c66eb; fill layer/model/what
 updated: '2026-10-23'
 ---

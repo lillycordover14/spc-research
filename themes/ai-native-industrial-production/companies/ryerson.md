@@ -37,6 +37,7 @@ sources:
 - src-20261028-0b1856
 - src-20261028-5feacf
 - src-20261029-f7d64e
+- src-20261201-6c0d6c
 data_quality: ''
 updated: '2026-10-22'
 ---
@@ -48,6 +49,7 @@ Public metals service center (cut-to-size, processing). The incumbent Nox Metals
 Benchmark / incumbent, not a target.
 
 ## Traction and signals
+- 2026-12-01: Citi conference deck: Q3 YTD combined GM ex-LIFO 18.7%, opex 15.9% of sales, adj. EBITDA ex-LIFO 4.9%; ~150 locations, ~7% share, ~6,500 staff; synergies $51.2M run rate vs $40M yr-1 target, $120M by early 2028; ~1,000 bps transactional premium; moving downstream into kits, assemblies, data center racking; 'digital and AI' listed as lever 5; FY26 capex $75M [src-20261201-6c0d6c]
 - 2026-10-29: Q3 call: transactional vs program spread ~1,000 bps; volume beat from responding to quotes on lead time; customers now want 24-48h vs 2-3 days; ~90% of Olympic data integrated; data center + power ~9% of revenue [src-20261029-f7d64e]
 - 2026-10-28: 10-Q: Section 338 duties on Canadian steel/aluminum from Sep 15, 2026; IEEPA ruling did not touch 232; mostly domestic buying [src-20261028-5feacf]
 - 2026-10-28: Q3 2026 (as RYZ) revenue $2.18B incl. $602M Olympic; GM 17.2% (18.5% ex-LIFO); adj. EBITDA ex-LIFO $115M (5.3%); synergies $52M run-rate; net debt $966M, 3.2x [src-20261028-0b1856]

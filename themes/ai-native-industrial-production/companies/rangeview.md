@@ -127,6 +127,7 @@ sources:
 - src-20261204-d5e093
 - src-20261204-9c78b4
 - src-20261204-58dce8
+- src-20261202-9dc52e
 data_quality: auto-created stub from src-20260923-3ab808; fill layer/model/what
 updated: '2026-10-23'
 ---
@@ -136,6 +137,7 @@ updated: '2026-10-23'
 ## Why it fits the theme (or doesn't)
 
 ## Traction and signals
+- 2026-12-02: $43M Series A led by Sequoia (Shaun Maguire to board); founder says it casts parts 'in weeks'; Ed Mehr and Zane Hengsperger publicly endorse [src-20261202-9dc52e]
 
 ## Economics (what we know)
 

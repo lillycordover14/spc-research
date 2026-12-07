@@ -3,6 +3,13 @@
 Dated, newest first, one line each, source id at the end. Funding, hires, contracts, plants, policy. No "no news" lines.
 Agent appends here on every sweep; weekly synthesis rolls these up. Lines marked [Harmonic] have no document source yet.
 
+- 2026-12-07 — SendCutSend: ~800 staff, 540k sq ft in 4 states, ~15k tons/yr; Series B ~$140M at $2.1B (Spark); $1.1M per robot-tended 2-machine CNC cell; >100% y/y; bought two suppliers' entire 2027 machine output (Arena) [src-20261207-4b979f]
+- 2026-12-04 — [mention: Edward Mehr] Machina Labs: Mach Hammer, Huntsville, $80M+ private capital, 50+ RoboCraftsman cells, ~300k sq ft total floor; laser welding next; custom auto 'will outgrow' defense (X) [src-20261204-006598]
+- 2026-12-04 — Machina Labs: Huntsville 200k sq ft site triples footprint, mid-2027, JASSM first; 2 more sites in 2027 (US auto, one abroad); defense ~70-80% of business (Mehr to Breaking Defense) [src-20261204-05902b]
+- 2026-12-04 — Nox Metals: RFQ to delivered metal in 24 hours; software finds, nests, costs and ship-dates a job in seconds (Hengsperger on X) [src-20261204-8899a9]
+- 2026-12-04 — Policy/labor: NAM Q4 survey, 43.9% of manufacturers cut or delayed machinery purchases on tariffs; capex outlook +2.4%; 53% use recruiters for skilled production roles [src-20261204-94b06a]
+- 2026-12-02 — [mention: Edward Mehr] Rangeview: $43M Series A led by Sequoia; 'coming for the casting stone'; Hengsperger (Nox) also toured and endorsed [src-20261202-9dc52e]
+- 2026-12-01 — Ryerson (incumbent): Q3 YTD GM ex-LIFO 18.7%, EBITDA ex-LIFO 4.9%; ~1,000 bps transactional premium; pushing downstream into kits/assemblies; 'digital and AI' lever with no metrics (Citi deck) [src-20261201-6c0d6c]
 - 2026-11-29 — Nox Metals: instant quotes now live for aluminum plate and bar, Inconel bar, stainless bar (Hengsperger on X) [src-20261129-496380]
 - 2026-11-29 — [mention: Edward Mehr] Machina Labs: RoboCraftsman runs 4 trades autonomously, 'qualified', makes missile structures, crewed aircraft, drones, car bodies (X) [src-20261129-3020b5]
 - 2026-11-25 — [mention: Katherine Boyle] Saronic: third 52-ft Mirage ASV off the Austin line [src-20261125-e4f6d4]

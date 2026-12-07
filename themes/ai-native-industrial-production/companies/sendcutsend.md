@@ -14,8 +14,8 @@ fit:
 - in-house-software
 - data-loop
 - speed-moat
-stage: series-a
-total_raised_usd: 116000000
+stage: series-b
+total_raised_usd: 256000000
 last_round:
   date: '2026-05-19'
   amount_usd: 110000000
@@ -33,7 +33,7 @@ founders:
 - name: Jim Belosic
   role: Founder & CEO
   prior: ShortStack.com co-founder (B2B SaaS); self-taught coder, web designer
-headcount: 169
+headcount: 800
 customers: []
 harmonic_urn: urn:harmonic:company:57079
 affinity_id: null
@@ -93,7 +93,8 @@ sources:
 - src-20261118-0c766f
 - src-20261123-57574f
 - src-20261205-81a20e
-data_quality: Round is the first institutional round (May 2026), no series letter in press; slide 8 calls it Series B, Harmonic Series A. Total raised $116M = $110M + $6M friends-and-family per press; Harmonic shows $117.89M. Press says founded by two software engineers but names only Belosic; second co-founder not identified in sources. $140M revenue run rate comes from a deleted Turner Novak post via Traders Union; low confidence.
+- src-20261207-4b979f
+data_quality: 'Round is the first institutional round (May 2026), no series letter in press; slide 8 calls it Series B, Harmonic Series A. Total raised $116M = $110M + $6M friends-and-family per press; Harmonic shows $117.89M. Press says founded by two software engineers but names only Belosic; second co-founder not identified in sources. $140M revenue run rate comes from a deleted Turner Novak post via Traders Union; low confidence. 2026-12-07: Arena reports a Series B of ''another 140 million'' at $2.1B led by Spark (CRV, MHS, Sequoia, Paradigm), no date given; total_raised = $116M + $140M, derived; headcount ''almost 800'' [src-20261207-4b979f].'
 updated: '2026-10-22'
 ---
 
@@ -110,6 +111,7 @@ SendCutSend (Reno, founded 2018) is an instant-quote online metal parts service 
 Belosic argues "software first" is a VC trap, which is the counterpoint to the software-first model in our taxonomy [src-20260624-3dc6f7].
 
 ## Traction and signals
+- 2026-12-07: Arena: ~800 staff, 540,000 sq ft in 4 states (Pittston PA newly open), ~15,000 tons/yr, ~450 hires in 2026; Series B ~$140M at $2.1B led by Spark (CRV, MHS, Sequoia, Paradigm); $1.1M per robot-tended 2-machine CNC cell, 30 more ordered, 1 operator per 6-8 machines; >100% y/y growth; bought entire 2027 inventory of two machine suppliers; Las Vegas, Southeast, second Reno site next; experimenting with injection molding [src-20261207-4b979f]
 - 2026-11-18: Belosic on POWERS Pod: ~800 people, ~$200M annual revenue, 7-8 locations; ~$75-80M revenue and ~300 people at Series A; growing ~100% y/y; customers pay a premium for speed; preferred machines bought out through 2027; 13-month power upgrade in Nevada; lease-to-parts record under 30 days; two acquisitions in progress [src-20261118-0c766f]
 - 2026-11-01: Belosic on X: 2026 'bigger than all the other years combined, and next year looks like a repeat' [src-20261101-41a70a]
 - 2026-10-23: FABTECH: almost 800 employees; sites Reno, Arlington TX, Paris KY, Pittston PA; next southeast, Great Lakes, Las Vegas; typical lead time 3-5 days, Noon by Noon next-day; OEM runs a big part of growth [src-20261023-ff0b31]

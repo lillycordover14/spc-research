@@ -85,6 +85,8 @@ sources:
 - src-20261102-6a8992
 - src-20261114-c1a309
 - src-20261128-becee7
+- src-20261208-7d9abd
+- src-20261208-018d96
 data_quality: Seed card from Harmonic, pulled 2026-10-26. SPC has prior diligence material on Emerald AI (dataroom review skill); link those notes.
 updated: '2026-10-26'
 ---

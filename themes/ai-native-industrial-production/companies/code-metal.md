@@ -26,6 +26,7 @@ spc_owner: Lilly
 tags: []
 sources:
 - src-20261014-8b179c
+- src-20261207-3e2692
 data_quality: auto-created stub from src-20261014-8b179c; fill layer/model/what
 updated: '2026-10-22'
 ---

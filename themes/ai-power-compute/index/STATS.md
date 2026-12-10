@@ -1,10 +1,10 @@
-# Index stats — Power and compute: the AI buildout bottleneck — 2026-12-08
+# Index stats — Power and compute: the AI buildout bottleneck — 2026-12-10
 
-- sources: 1266  | companies: 16 | people: 0
+- sources: 1295  | companies: 16 | people: 0
 
 ## Sources by type
 - alphasense: 31
-- article: 1116
+- article: 1145
 - filing: 26
 - market-research: 6
 - other: 5
@@ -13,7 +13,7 @@
 
 ## Sources by status
 - summarized: 136
-- unread: 1130
+- unread: 1159
 
 ## Sources by layer
 - grid-interconnection: 50
@@ -40,10 +40,10 @@
 - status=tracking: 7
 
 ## Most-mentioned companies
-- google: 651
-- fireworks-ai: 84
+- google: 673
+- fireworks-ai: 86
 - together-ai: 58
-- baseten: 55
+- baseten: 56
 - applied-compute: 46
 - emerald-ai: 35
 - simplismart: 30

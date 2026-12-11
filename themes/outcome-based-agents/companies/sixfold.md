@@ -177,6 +177,9 @@ sources:
 - src-20261209-3b6d9f
 - src-20261210-be4655
 - src-20261209-01d9c7
+- src-20261210-83b39a
+- src-20261210-12271c
+- src-20261210-26bf72
 data_quality: Card promoted 2026-10-28 by grokbot at 2 independent sources (funding report plus VC primer). Company-only claims labeled. n/v fields left blank.
 updated: '2026-10-29'
 ---

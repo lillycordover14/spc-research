@@ -160,6 +160,9 @@ sources:
 - src-20261210-395bbb
 - src-20261209-4b98c4
 - src-20261210-e84425
+- src-20261211-7e09c9
+- src-20261211-e8dc3a
+- src-20261211-d0a9bd
 data_quality: grokbot producers deep dive 2026-10-23
 updated: '2026-10-23'
 ---

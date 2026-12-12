@@ -369,6 +369,15 @@ sources:
 - src-20261211-a1c3cd
 - src-20261210-eabd2f
 - src-20261211-69e271
+- src-20261211-17a7ce
+- src-20261211-b45772
+- src-20261211-e43566
+- src-20261211-afd2c9
+- src-20261211-cb9b6b
+- src-20261211-eb1f3d
+- src-20261211-5661d9
+- src-20261212-a7d253
+- src-20261211-ba0622
 data_quality: v7 card from filed sources 2026-10-29
 updated: '2026-10-29'
 ---

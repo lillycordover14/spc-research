@@ -92,6 +92,7 @@ sources:
 - src-20261205-ad82b8
 - src-20261207-baaf23
 - src-20261203-b89994
+- src-20261210-fa944e
 data_quality: Benchmark card, unsourced. Fill stage, funding and numbers from sources.
 updated: '2026-10-26'
 ---

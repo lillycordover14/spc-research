@@ -68,6 +68,7 @@ sources:
 - src-20261027-93d80b
 - src-20261202-9dc52e
 - src-20261204-8899a9
+- src-20261212-31a0eb
 data_quality: 'Harmonic best match (urn:harmonic:company:62395481) is a DIFFERENT company (Bitterroot Valley fab shop); resolve by domain noxmetals.co. Headcount conflict: YC page says 52, Built In LA says 11 (Oct 2026). Daily Detroit (Jun 2026) says company is ~7 months old, which conflicts with YC S25 launch (Aug 2025); treat founded as 2025. Total raised = $4.6M pre-seed (Michigan Enjoyer) + $11.5M seed; Seedtable date 2026-06 matches YC news item 2026-06-14. $1.5B etc. not applicable.'
 updated: '2026-10-23'
 ---
@@ -85,6 +86,8 @@ Nox Metals is a Detroit (YC S25) metals service center rebuilt as an owner-opera
 - Net: metals-supply layer, owner-operator, but closer to a fast service center than a new kind of plant. SPC passed Oct 2026 as too early; the test for the next round is whether automation plus speed earns a margin premium over the 15-25% GM service-center norm.
 
 ## Traction and signals
+- 2026-12-12: new 300,000 sq ft facility in Livonia, MI ('Megaworks'), keys Dec 8, open interviews Dec 15; Hengsperger: software is used only in Nox's own shop, FDEs on the floor [src-20261212-31a0eb]
+- 2026-12-07: [mention: Chris Power] 'so incredibly proud of @zanehengsperger and the Nox team' [src-20261212-31a0eb]
 - 2026-12-04: Hengsperger on X: RFQ to delivered metal in 24 hours; software finds metal, nests, costs and gives a ship date in seconds, same plan used to pull plate and cut; target 1-2 day lead time [src-20261204-8899a9]
 - 2026-12-02: Hengsperger says he toured Rangeview weeks before its Series A [src-20261202-9dc52e]
 - 2026-11-29: Hengsperger on X: instant quotes and fast orders now live for aluminum plate, aluminum bar, Inconel bar and stainless bar; polling sheet, titanium or specialty plate next; site lists Ferndale, MI and mill certs included [src-20261129-496380]

@@ -100,6 +100,7 @@ sources:
 - src-20261103-38a66c
 - src-20261103-82704d
 - src-20261015-0154f2
+- src-20261211-1cc58e
 data_quality: ''
 updated: '2026-11-09'
 ---
@@ -111,6 +112,7 @@ Public marketplace for custom parts; no plants (asset-light). The anti-thesis co
 Benchmark / incumbent, not a target.
 
 ## Traction and signals
+- 2026-12-11: HP collaboration puts Xometry Workcenter job matching inside HP MJF build planning so 5,000+ partners fill empty build space; US early 2027 [src-20261211-1cc58e]
 - 2026-11-03: Q3 2026 revenue $252.4M (+40%), marketplace +43% at record 36.0% marketplace GM (+130 bps q/q), first GAAP profit $1.9M, adj. EBITDA $21.4M; active buyers 93,812; FY26 growth outlook raised to ~37%; Q4 guide $254-256M [src-20261103-38a66c] [src-20261103-afe6f2]
 - 2026-11-03: Siemens Designcenter native integration, beta Q1 2027; $50M Siemens investment and ~$250M follow-on behind $505M cash [src-20261103-afe6f2]
 - 2026-11-03: 10-Q: marketplace GM 36.0% vs 35.7%, credited to AI platform and supplier network; 98% of revenue from existing accounts; US segment revenue $213.4M [src-20261103-82704d]

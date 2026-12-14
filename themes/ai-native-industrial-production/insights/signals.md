@@ -3,6 +3,18 @@
 Dated, newest first, one line each, source id at the end. Funding, hires, contracts, plants, policy. No "no news" lines.
 Agent appends here on every sweep; weekly synthesis rolls these up. Lines marked [Harmonic] have no document source yet.
 
+- 2026-12-13 — [mention: Edward Mehr] SendCutSend: named as the quick-turn prototype model; Mehr says Machina targets the 1,000s to 10,000s 'missing middle' (X) [src-20261213-d5f855]
+- 2026-12-12 — Nox Metals: new 300,000 sq ft Livonia, MI facility ('Megaworks'), hiring from Dec 15; software used only in-house (Hengsperger on X) [src-20261212-31a0eb]
+- 2026-12-11 — Xometry (incumbent): Workcenter job matching built into HP MJF build planning for 5,000+ partners, US early 2027 [src-20261211-1cc58e]
+- 2026-12-10 — SendCutSend: Belosic says it is weighing a nine-figure investment in Georgia (X) [src-20261210-0edfd2]
+- 2026-12-10 — Re:Build (incumbent): one of 10 Drone Dominance Gauntlet 3 finalists, 400 production drones for March fly-off, 100,000-unit order at stake [src-20261210-f64f70]
+- 2026-12-09 — Amca: $960M Series C (equity and debt); 9 factories; Tobyhanna Army Depot re-engineering agreement (Construct post) [src-20261209-549e91]
+- 2026-12-09 — [mention: Delian Asparouhov] Amca: posts FF seed memo, TransDigm-style roll-up, FF 'don't love the rollup model' [src-20261209-600ef5]
+- 2026-12-09 — [mention: Katherine Boyle] Amca: 'Civilizational project' on the Series C [src-20261209-600ef5]
+- 2026-12-09 — [mention: Dayna Grayson] Amca: Construct in seed and Series C [src-20261209-600ef5]
+- 2026-12-08 — Hadrian: State of the Company, attained revenue >10x y/y (non-GAAP), 886 staff, 850k sq ft operating + 3M+ building, $1.68 own capital per $1 committed, Opus reads legacy drawings [src-20261208-ba42ef]
+- 2026-12-08 — [mention: Katherine Boyle] Hadrian: praises Power and team on X [src-20261209-600ef5]
+- 2026-12-07 — [mention: Chris Power] Nox Metals: 'so incredibly proud of' Hengsperger and team (X) [src-20261212-31a0eb]
 - 2026-12-07 — SendCutSend: ~800 staff, 540k sq ft in 4 states, ~15k tons/yr; Series B ~$140M at $2.1B (Spark); $1.1M per robot-tended 2-machine CNC cell; >100% y/y; bought two suppliers' entire 2027 machine output (Arena) [src-20261207-4b979f]
 - 2026-12-04 — [mention: Edward Mehr] Machina Labs: Mach Hammer, Huntsville, $80M+ private capital, 50+ RoboCraftsman cells, ~300k sq ft total floor; laser welding next; custom auto 'will outgrow' defense (X) [src-20261204-006598]
 - 2026-12-04 — Machina Labs: Huntsville 200k sq ft site triples footprint, mid-2027, JASSM first; 2 more sites in 2027 (US auto, one abroad); defense ~70-80% of business (Mehr to Breaking Defense) [src-20261204-05902b]

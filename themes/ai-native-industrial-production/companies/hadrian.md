@@ -150,6 +150,8 @@ sources:
 - src-20261123-75580f
 - src-20261118-bbcce6
 - src-20261207-e0e36e
+- src-20261208-ba42ef
+- src-20261209-600ef5
 data_quality: Slide 8 shows ~$1.6B Series C; TNW says valuation was ~$1.6B in Jan 2026 and Series C was $260M in Jul 2025 (equity+MS loan), so the $1.6B mark may be a Jan 2026 extension; unresolved. Series D $1.37B at $7.87B (Aug 2026) plus $360M revolver (Aug 17 2026). Headcount 643 from Harmonic; TNW says target 2,000 within a year. Casting/forging/additive claim in the old file is unsourced; sources only evidence CNC machining, inspection, scheduling and submarine assemblies. total_raised_usd from Harmonic, likely includes debt. Founded 2020 (Wikipedia) vs 2021 (TNW).
 updated: '2026-10-23'
 news_query: '"Hadrian" (factory OR manufacturing OR machining OR Lockheed OR "Chris Power" OR aerospace) -cyber -cybersecurity -testnet -wall'
@@ -181,6 +183,8 @@ Hadrian builds and runs highly automated factories that make precision metal com
 - Model is hybrid: parts sales plus factories-as-a-service for DoD [src-20250721-d99a2a]. Too large for an SPC entry; it is the benchmark for the financing stack (equity for software and people, bank debt for machines, government co-investment for segment plants) and the likely acquirer or partner for smaller names.
 
 ## Traction and signals
+- 2026-12-08: [mention: Katherine Boyle] praises Power and Hadrian on X [src-20261209-600ef5]
+- 2026-12-08: State of the Company (company claims): attained revenue (non-GAAP) >10x y/y; 95% of value on time, ~98% met requirements; units shipped >35x year one; 886 staff (346 a year ago), technicians 81 to 199; 850k sq ft operating, 3M+ sq ft under construction; F4 Alabama $1.5B private + $900M Navy, first part July 2027; Lockheed Grand Prairie 7-yr cell live early 2027; Mesa F3 104 people; $1.68 own capital per $1 committed; Opus reads legacy drawings and writes production plans; machinist training 15-18 days [src-20261208-ba42ef]
 - 2026-11-25: Tectonic, citing Politico Pro: Hadrian fronts the 'Arsenal Acceleration Network' consortium, pitching OSC since August for $15B plus $10B private capital for SRMs, interceptors, small and cruise missiles, UAVs; DoW IG opened an audit of startup awards; Raskin requested 1789-related records [src-20261125-887226]
 - 2026-11-24: ProPublica: OSC weighing ~$15B loan (Pentagon disputes size, 'early stages') for a dozen automated factories with partners; ~2x Hadrian's valuation and 10x OSC's largest recent deal; Pentagon staff doubt hiring and expansion pace; Hadrian says it was a consortium, never a direct loan [src-20261124-ae7ced]
 - 2026-11-23: Katherine Boyle quote-posts Hadrian's San Francisco factory campus announcement ('The Factory is the Frontier') [src-20261125-e4f6d4]

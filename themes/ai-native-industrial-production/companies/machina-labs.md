@@ -126,6 +126,7 @@ sources:
 - src-20261204-006598
 - src-20261202-9dc52e
 - src-20261214-4fce07
+- src-20261213-d5f855
 data_quality: 'Hybrid: runs its own plants (2 in LA, each <100k sq ft) and sells/places RoboCraftsman cells. Series C $124M (Feb 2026) per press; lead and valuation undisclosed, Harmonic shows $333M post. Slide 8 ''$124M Series C'' is the round size, not valuation. Press release calls the 200k sq ft Intelligent Factory ''production-ready'' and the third facility, but Axios the same day says the site is still being negotiated (NM, TX, AL, Reno); treat as planned. Total raised $172.3M is Harmonic''s figure; press does not state it.'
 updated: '2026-10-22'
 ---
@@ -143,6 +144,7 @@ Machina Labs (LA, founded 2019) runs software-defined factories that form, machi
 Tension for the thesis: hybrid model. Lockheed and Toyota on the cap table want cells and capacity, not just parts. Whether more value sits in running the plant or shipping the cell is still open.
 
 ## Traction and signals
+- 2026-12-13: Mehr/Machina on X: target is the 'missing middle', 1,000s to 10,000s of units, where labor or idle capacity eats margins; nTop tie-up to automate design intent to part; Mehr bets AI designs more parts than humans within 2 years [src-20261213-d5f855]
 - 2026-12-04: Breaking Defense interview: 200,000 sq ft Huntsville site triples footprint, mid-2027, JASSM components first; two more sites next year (US 'automotive flavor', one abroad); defense ~70-80% of business; LUCAS airframes from two expeditionary cells [src-20261204-05902b]
 - 2026-12-04: Mehr on X: Mach Hammer (Huntsville) backed by $80M+ private capital; first RoboCraftsman shipped, scales to 50+ cells, total shop floor eventually ~300,000 sq ft; site does machining, welding, heat treat for final assemblies; laser welding next; Dec 1 bet that custom auto outgrows defense [src-20261204-006598]
 - 2026-11-29: Mehr on X: RoboCraftsman runs 4 trades autonomously from design, self-calibrates, is 'qualified' and makes missile structures, crewed aircraft, drones and car bodies [src-20261129-3020b5]

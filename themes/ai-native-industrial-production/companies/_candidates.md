@@ -205,3 +205,6 @@ source: comments. See insights/comments-aggregate.md.
 - 2026-10-23 | Lux Semiconductors | semis-packaging | pilot only | [src-20230228-ac0ba6] | grokbot
 - 2026-10-23 | Chipletz | excluded | fabless design only | [src-20261001-a53a74] | grokbot
 - 2026-10-23 | Dunia Innovations | excluded | R&D only | [src-20241023-6c52d3] | grokbot
+
+## Alert flags, 2026-12-14
+- 2026-12-14 | Amca | precision-parts | experts.yml alert: named by 3 tracked people (Asparouhov, Boyle, Grayson) Dec 9; $960M Series C, 9 factories, Tobyhanna depot deal; already a candidate card, review for promotion to tracking (stage check vs seed-to-D rule: Series C) [src-20261209-549e91] [src-20261209-600ef5] | grokbot

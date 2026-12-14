@@ -170,6 +170,8 @@ sources:
 - src-20261213-2f9dd2
 - src-20261213-c8af60
 - src-20261214-31df5d
+- src-20261209-549e91
+- src-20261209-600ef5
 data_quality: grokbot producers deep dive 2026-10-23
 updated: '2026-10-23'
 ---
@@ -182,6 +184,8 @@ updated: '2026-10-23'
 
 ## Traction and signals
 <!-- Dated bullets, newest first, each ending with a source id: "- 2026-07-22 — $15M seed led by X [src-20260722-ab12cd]" -->
+- 2026-12-09: Asparouhov posts FF's July 2024 seed memo: TransDigm-style roll-up with forward-deployed engineers; FF 'don't love the rollup model', cautious on doubling down; Boyle and Grayson also post; 3 tracked people in 30 days [src-20261209-600ef5]
+- 2026-12-09: $960M Series C (equity and debt); nine factories; new Tobyhanna Army Depot agreement to embed engineers and re-engineer/co-produce parts; co-investors a16z, Lightspeed, Caffeinated, Altimeter, Lux (Construct post) [src-20261209-549e91]
 
 ## Economics (what we know)
 <!-- Pricing, lead time, gross margin, capex per $ revenue, utilization, financing of the plant -->

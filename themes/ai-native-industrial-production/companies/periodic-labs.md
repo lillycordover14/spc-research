@@ -77,6 +77,7 @@ sources:
 - src-20261001-6bb427
 - src-20260315-28f497
 - src-20261126-3b59aa
+- src-20261203-ce602a
 data_quality: 'Slide 8: $300M seed. Harmonic: $1.1B raised at $7.5B (2026-06-03). Press: $300M seed at $1.3B (Sep 2025, Felicis lead) then $500M+ at $7.5B led by AMP reported as ''advanced talks'' May 2026 [src-20260514-5796ab]; round amount and lead not confirmed post-close. HQ: Harmonic says Menlo Park, press says San Francisco. Out of SPC range; benchmark only.'
 updated: '2026-10-23'
 ---
@@ -92,6 +93,7 @@ Periodic builds AI scientists and the autonomous labs they operate in: robotic a
 - Net: fits the 'own the loop' logic as a benchmark for where frontier-AI money thinks the physical-data moat is. Not an owner-operator of production and priced as a frontier lab ($1.3B to $7.5B in 8 months) [src-20260514-5796ab]. Track, don't model.
 
 ## Traction and signals
+- 2026-12-03: Fedus at SGLang Summit: 1,300 H200s plus held-out lab data took an open model from ~2-3% to above a frontier model on Periodic's benchmarks; built own X-ray structure analysis model; humans still set hypotheses [src-20261203-ce602a]
 - 2026-11-13: Rishabh Agarwal (founding member): 1,300 previous-generation GPUs plus own lab data beat a frontier model on a target task; lab still needs technicians, not fully automated [src-20261113-a56a41]
 - 2026-09-17: Own RL stack built for <$1M; at full lab throughput, 4 months of experiments in <2 weeks [src-20260917-1bcb81]
 - 2026-06-03 — Round closed at $7.5B valuation per Harmonic; total raised ~$1.1B [Harmonic]

@@ -3,6 +3,8 @@
 Dated, newest first, one line each, source id at the end. Funding, hires, contracts, plants, policy. No "no news" lines.
 Agent appends here on every sweep; weekly synthesis rolls these up. Lines marked [Harmonic] have no document source yet.
 
+- 2026-12-08 — [mention: Jim Belosic] [mention: Jordan Black] Fortune Brainstorm AI panel: 'automate last' in high-mix work; AI helps inventory, not people; venture money not for loan-financeable machines [src-20261208-c3d74f]
+- 2026-12-03 — Periodic Labs: Fedus says 1,300 H200s plus held-out lab data beat a frontier model on its own benchmarks [src-20261203-ce602a]
 - 2026-12-13 — [mention: Edward Mehr] SendCutSend: named as the quick-turn prototype model; Mehr says Machina targets the 1,000s to 10,000s 'missing middle' (X) [src-20261213-d5f855]
 - 2026-12-12 — Nox Metals: new 300,000 sq ft Livonia, MI facility ('Megaworks'), hiring from Dec 15; software used only in-house (Hengsperger on X) [src-20261212-31a0eb]
 - 2026-12-11 — Xometry (incumbent): Workcenter job matching built into HP MJF build planning for 5,000+ partners, US early 2027 [src-20261211-1cc58e]

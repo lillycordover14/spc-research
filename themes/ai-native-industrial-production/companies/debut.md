@@ -583,6 +583,21 @@ sources:
 - src-20261212-c38117
 - src-20261211-7c582a
 - src-20261212-2a328d
+- src-20261213-3e3b80
+- src-20261212-05b105
+- src-20261214-5766bc
+- src-20261213-365550
+- src-20261212-2588f4
+- src-20261212-a4da11
+- src-20261213-12e0a4
+- src-20261213-85ef4e
+- src-20261213-7ffbbe
+- src-20261212-88663b
+- src-20261213-9a8b8d
+- src-20261213-176f5f
+- src-20261214-999fe0
+- src-20261212-399b32
+- src-20261211-ec9395
 data_quality: auto-created stub from src-20250801-a4ae9d; fill layer/model/what
 updated: '2026-10-27'
 ---

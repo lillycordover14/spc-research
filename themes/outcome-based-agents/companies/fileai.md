@@ -43,6 +43,7 @@ sources:
 - src-20261117-6fddef
 - src-20261117-210abc
 - src-20261117-6b48aa
+- src-20261214-183208
 data_quality: v7 card from filed source 2026-10-29; traction not verified
 updated: '2026-10-29'
 ---

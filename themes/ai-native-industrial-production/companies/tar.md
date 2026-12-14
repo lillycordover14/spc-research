@@ -503,6 +503,13 @@ sources:
 - src-20261212-d93b2a
 - src-20261212-100d3e
 - src-20261212-a8bbba
+- src-20261213-3b4a5f
+- src-20261212-2b88a3
+- src-20261213-8b86e2
+- src-20261213-357d2e
+- src-20261214-74eeed
+- src-20261213-e106df
+- src-20261214-af9819
 data_quality: auto-created stub from src-20260908-e3a897; fill layer/model/what
 updated: '2026-10-23'
 ---

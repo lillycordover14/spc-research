@@ -86,6 +86,7 @@ sources:
 - src-20261109-e94260
 - src-20261027-b66c39
 - src-20261113-0cadad
+- src-20261214-54b330
 data_quality: Seed card from Harmonic, pulled 2026-10-26. $16.3M total with a Series B label looks small; verify round history.
 updated: '2026-10-26'
 ---

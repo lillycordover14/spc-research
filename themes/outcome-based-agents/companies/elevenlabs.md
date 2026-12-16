@@ -186,6 +186,7 @@ sources:
 - src-20261214-653d18
 - src-20261216-214788
 - src-20261215-8950a2
+- src-20261216-7ea648
 data_quality: Stub from src-20260310-e66bf3; what from the expert call, other fields n/v
 updated: '2026-10-27'
 ---

@@ -42,6 +42,13 @@ sources:
 - src-20261119-bb62c4
 - src-20261124-fa7e0c
 - src-20261203-328b9c
+- src-20261216-1eab47
+- src-20261216-cdc658
+- src-20261216-ea00b6
+- src-20261216-558baf
+- src-20261216-bf86dc
+- src-20261216-c4c077
+- src-20261216-65d565
 data_quality: 'created by grokbot for incumbents-vs-ai-native; threat view: High as in-sourcer; also major customer'
 updated: '2026-10-22'
 ---

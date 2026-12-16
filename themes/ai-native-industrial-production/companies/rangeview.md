@@ -154,6 +154,9 @@ sources:
 - src-20261210-6bce6f
 - src-20261212-d78827
 - src-20261205-e550ec
+- src-20261215-fb5d05
+- src-20261202-d91a51
+- src-20261216-76400b
 data_quality: auto-created stub from src-20260923-3ab808; fill layer/model/what
 updated: '2026-10-23'
 ---

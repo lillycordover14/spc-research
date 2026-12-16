@@ -108,6 +108,8 @@ sources:
 - src-20261119-673541
 - src-20261122-b75751
 - src-20261214-7da77b
+- src-20261215-fd6dcd
+- src-20261215-1513cc
 data_quality: Seed card from Harmonic, pulled 2026-10-26. Harmonic also has a secondary record and an investor entity named Applied Compute; this card is urn 61283283. Customers and pricing unverified.
 updated: '2026-10-26'
 ---

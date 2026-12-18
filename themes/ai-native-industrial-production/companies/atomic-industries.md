@@ -72,6 +72,11 @@ sources:
 - src-20261216-40fa89
 - src-20261216-0fcf72
 - src-20261216-d0f7cc
+- src-20261218-38924e
+- src-20261218-7a80db
+- src-20261217-f81e62
+- src-20261217-599790
+- src-20261216-965f74
 data_quality: profiled in primer v7.1 section 5.11A; performance and revenue figures are company claims
 updated: '2026-10-27'
 ---

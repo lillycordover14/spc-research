@@ -424,6 +424,12 @@ sources:
 - src-20261217-079a4e
 - src-20261217-ec86e0
 - src-20261217-112c7a
+- src-20261218-354963
+- src-20261217-be52f7
+- src-20261217-afdaf2
+- src-20261218-2ba567
+- src-20261218-015000
+- src-20261218-31f94a
 data_quality: v7 card from filed sources 2026-10-29
 updated: '2026-10-29'
 ---

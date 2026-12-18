@@ -136,6 +136,8 @@ sources:
 - src-20261217-a496d6
 - src-20261217-ff2c21
 - src-20261217-79893c
+- src-20261217-c21748
+- src-20261217-689a66
 data_quality: Benchmark card for the harness layer, unsourced. Fill from sources.
 updated: '2026-10-23'
 ---

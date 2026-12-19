@@ -1,10 +1,10 @@
-# Index stats — Vertically Integrated Industries — 2026-12-18
+# Index stats — Vertically Integrated Industries — 2026-12-19
 
-- sources: 7852  | companies: 164 | people: 16
+- sources: 7953  | companies: 164 | people: 16
 
 ## Sources by type
 - alphasense: 10
-- article: 7109
+- article: 7210
 - dataset: 13
 - expert-call: 49
 - filing: 371
@@ -16,7 +16,7 @@
 ## Sources by status
 - reviewed: 1
 - summarized: 1011
-- unread: 6840
+- unread: 6941
 
 ## Sources by layer
 - precision-parts: 165
@@ -43,18 +43,18 @@
 - status=tracking: 15
 
 ## Most-mentioned companies
-- again: 684
-- debut: 634
-- figure: 591
-- tar: 530
-- twelve: 403
-- geno: 358
-- deterrence: 260
-- substrate: 241
-- mp-materials: 230
-- tulip: 184
+- again: 697
+- debut: 643
+- figure: 600
+- tar: 536
+- twelve: 409
+- geno: 362
+- deterrence: 265
+- substrate: 243
+- mp-materials: 234
+- tulip: 186
 - nominal: 180
-- instrumental: 154
-- boston-dynamics: 140
-- rangeview: 139
-- zapata: 139
+- instrumental: 155
+- boston-dynamics: 145
+- rangeview: 143
+- zapata: 143

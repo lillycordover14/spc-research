@@ -100,6 +100,7 @@ sources:
 - src-20261213-d5f855
 - src-20261208-c3d74f
 - src-20261214-1134d5
+- src-20261215-4773b9
 data_quality: 'Round is the first institutional round (May 2026), no series letter in press; slide 8 calls it Series B, Harmonic Series A. Total raised $116M = $110M + $6M friends-and-family per press; Harmonic shows $117.89M. Press says founded by two software engineers but names only Belosic; second co-founder not identified in sources. $140M revenue run rate comes from a deleted Turner Novak post via Traders Union; low confidence. 2026-12-07: Arena reports a Series B of ''another 140 million'' at $2.1B led by Spark (CRV, MHS, Sequoia, Paradigm), no date given; total_raised = $116M + $140M, derived; headcount ''almost 800'' [src-20261207-4b979f].'
 updated: '2026-10-22'
 ---

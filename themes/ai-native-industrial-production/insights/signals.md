@@ -3,6 +3,15 @@
 Dated, newest first, one line each, source id at the end. Funding, hires, contracts, plants, policy. No "no news" lines.
 Agent appends here on every sweep; weekly synthesis rolls these up. Lines marked [Harmonic] have no document source yet.
 
+- 2026-12-21 — Nox Metals: launched 'next size up' live-inventory instant quoting on noxmetals.com and mandatory phone signup for human-in-the-loop sales calls (Hengsperger on X) [src-20261221-489ea9]
+- 2026-12-17 — Nucor (incumbent): Q4 2026 EPS guided to $6.70-$6.80 vs $5.80 Q3 and $1.64 Q4 2025; steel mills up on higher ASP; 2027 demand led by data centers, energy/transport infra, advanced manufacturing [src-20261217-c93de5]
+- 2026-12-17 — SendCutSend: first parts cut at new PA facility (Dec 17); producing 200-300 lbs/hr of 6061 aluminum chips (Belosic on X) [src-20261217-4d0968]
+- 2026-12-17 — [mention: Delian Asparouhov] Vertical Labs (@VerticalxAI): Founders Fund co-led $15M seed for autonomous AI hardware engineer sitting between CAD and Ansys (X) [src-20261217-be1c92]
+- 2026-12-16 — Atomic Industries: DoW OSC signed conditional loan commitment of up to $1.125B paired with ~$1.125B private capital ($2.25B total) for US tooling, injection molding, and high-pressure die casting campus [src-20261216-271938]
+- 2026-12-16 — [mention: Chris Power] Atomic Industries: praises Aaron Slodov (@aphysicist) on OSC loan; separately warns family offices against unauthorized 0/0 fee Hadrian SPVs (X) [src-20261216-a1377d]
+- 2026-12-15 — CSIS (Jerry McGinn Senate testimony): defense spending ~3.1% of GDP (half Cold War); skilled-worker shortages remain binding DIB constraint [src-20261215-c222a8]
+- 2026-12-10 — Hadrian: Brad Barbin (Carbon open-source ERP/MES/QMS founder) joins Hadrian, arguing AI agents solve CAD/ERP/sourcing in <24h but cannot bypass steel supply, equipment lead times, or factory hiring [src-20261210-6090d8]
+- 2026-11-17 — Deloitte 2027 Outlooks: AI infra & electrification unfilled orders ~$248B (+6.1%), defense capital goods ~$229B (+8%); top 3 US defense primes hold $624B backlog ($454B pure defense), bottlenecked on qualified at-rate capacity [src-20261117-cb2ad5] [src-20261117-d387a2]
 - 2026-12-08 — [mention: Jim Belosic] [mention: Jordan Black] Fortune Brainstorm AI panel: 'automate last' in high-mix work; AI helps inventory, not people; venture money not for loan-financeable machines [src-20261208-c3d74f]
 - 2026-12-03 — Periodic Labs: Fedus says 1,300 H200s plus held-out lab data beat a frontier model on its own benchmarks [src-20261203-ce602a]
 - 2026-12-13 — [mention: Edward Mehr] SendCutSend: named as the quick-turn prototype model; Mehr says Machina targets the 1,000s to 10,000s 'missing middle' (X) [src-20261213-d5f855]

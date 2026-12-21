@@ -101,8 +101,9 @@ sources:
 - src-20261208-c3d74f
 - src-20261214-1134d5
 - src-20261215-4773b9
+- src-20261217-4d0968
 data_quality: 'Round is the first institutional round (May 2026), no series letter in press; slide 8 calls it Series B, Harmonic Series A. Total raised $116M = $110M + $6M friends-and-family per press; Harmonic shows $117.89M. Press says founded by two software engineers but names only Belosic; second co-founder not identified in sources. $140M revenue run rate comes from a deleted Turner Novak post via Traders Union; low confidence. 2026-12-07: Arena reports a Series B of ''another 140 million'' at $2.1B led by Spark (CRV, MHS, Sequoia, Paradigm), no date given; total_raised = $116M + $140M, derived; headcount ''almost 800'' [src-20261207-4b979f].'
-updated: '2026-10-22'
+updated: '2026-12-21'
 ---
 
 ## What they do
@@ -118,6 +119,7 @@ SendCutSend (Reno, founded 2018) is an instant-quote online metal parts service 
 Belosic argues "software first" is a VC trap, which is the counterpoint to the software-first model in our taxonomy [src-20260624-3dc6f7].
 
 ## Traction and signals
+- 2026-12-17: Belosic on X: first parts cut at new Pennsylvania facility (Dec 17); generating 200-300 lbs/hr of 6061 aluminum chips and seeking in-house remelting to ingot (Dec 20) [src-20261217-4d0968]
 - 2026-12-13: [mention: Edward Mehr] cites SendCutSend as the model for quick-turn prototypes, contrasting Machina's mid-volume focus [src-20261213-d5f855]
 - 2026-12-10: Belosic on X: weighing a nine-figure investment in Georgia, says state economic development is not responding [src-20261210-0edfd2]
 - 2026-12-08: Belosic at Fortune Brainstorm AI with Jordan Black: AI helps inventory forecasting, not shift or customer problems; automate last in high-mix work; venture money not for loan-financeable machines [src-20261208-c3d74f]

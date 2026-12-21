@@ -82,8 +82,10 @@ sources:
 - src-20261216-7acdf9
 - src-20261218-056cc9
 - src-20261217-e2bdc8
+- src-20261216-271938
+- src-20261216-a1377d
 data_quality: profiled in primer v7.1 section 5.11A; performance and revenue figures are company claims
-updated: '2026-10-27'
+updated: '2026-12-21'
 ---
 
 ## What they do
@@ -93,6 +95,8 @@ Designs injection molds with physics simulation plus ML, builds them in Warren (
 AI in the engineering step (mold design, process setup) feeding owned production; aimed at a shrinking US moldmaker base that loses to China on price (up to 40% cheaper) and design headcount [src-20250101-110ec0][src-20260130-9500f0]. Doesn't: commodity end-market, automation of parting lines still manual.
 
 ## Traction and signals
+- 2026-12-16: [mention: Chris Power] praises Aaron Slodov (@aphysicist) on X following OSC loan announcement ('Extremely good news for America') [src-20261216-a1377d]
+- 2026-12-16: DoW Office of Strategic Capital signed conditional loan commitment of up to $1.125B paired with ~$1.125B private capital ($2.25B total) for a large-scale US domestic manufacturing campus integrating mold design, toolmaking, polymer injection molding, and high-pressure die casting [src-20261216-271938]
 Claim (Slodov, Sept 2025): first big multi-year part programs, "mid eight figure range", ~50 staff [src-20250919-2805c7]. Drone-program molds and NYC subway production work [src-20250327-008034]. Defense-startup buyer uses Atomic more than Hadrian; "turn production in eight days" [src-20250729-a0a78c]. Shelby tax abatement, >$10M capex, 30-60 jobs [src-20260616-57c7d5].
 
 ## Economics (what we know)

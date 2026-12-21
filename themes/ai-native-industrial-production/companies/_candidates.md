@@ -4,6 +4,7 @@ Format: `- YYYY-MM-DD | Name | layer | one line | evidence src ids | who flagged
 Promote with `make new-company name="..."` once there are 2 independent sources or a founder conversation.
 
 ## To verify first (from this session)
+- 2026-12-21 | Vertical Labs Ltd. (@VerticalxAI) | adjacent | London AI hardware-engineering startup building autonomous engineer sitting between CAD (design) and Ansys (verification); software-first, not an owner-operator | $15M seed co-led by Founders Fund & Creandum [src-20261217-be1c92] | https://x.com/zebulgar/status/2133642791238656437 | grokbot
 - 2026-10-22 | Atomic Industries | fabrication (tooling) | AI-driven tool & die shop (Detroit); owner-operator pattern in tooling | $25M Series A [src-20261023-a3bfe7] | claude
 - 2026-10-22 | Vulcan Elements | metals-supply | US rare-earth magnet manufacturing; DoD-backed | Series A + $1.4B USG [src-20260923-c53c99] | claude
 - 2026-10-22 | Rangeview | casting | Printed-mold autonomous investment-casting foundry, El Segundo; Kratos/Navy work | Seed $4.2M Dec 2022 [src-20260923-3ab808] | claude

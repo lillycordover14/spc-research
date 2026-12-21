@@ -71,6 +71,7 @@ sources:
 - src-20261203-d42cc5
 - src-20261203-24b5a8
 - src-20261214-9842d3
+- src-20261221-1ababe
 data_quality: Seed card from Harmonic, pulled 2026-10-26. Harmonic lists a 2014 founding date, which conflicts with the co-founder start date (2026-01); treat founding year as unverified. model=usage-priced inferred from 'cost-effective token usage' API description; verify.
 updated: '2026-10-26'
 ---

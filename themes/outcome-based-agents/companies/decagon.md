@@ -74,6 +74,7 @@ sources:
 - src-20261116-92ba42
 - src-20261130-5f7591
 - src-20261214-93e437
+- src-20261221-6cb95f
 data_quality: Benchmark card, unsourced. Fill from sources.
 updated: '2026-10-29'
 ---

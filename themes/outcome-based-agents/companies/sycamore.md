@@ -72,6 +72,7 @@ sources:
 - src-20261116-a99fc3
 - src-20261214-cc2f47
 - src-20261217-2bbe76
+- src-20261221-64237b
 data_quality: 'Seed card from Harmonic, pulled 2026-10-23. Funding round detail (lead) not available; pricing model, customers and production deployments unverified. Name collides with Sycamore Partners (PE) and others: resolve by domain sycamore.so.'
 updated: '2026-10-29'
 ---

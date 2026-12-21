@@ -83,6 +83,7 @@ sources:
 - src-20261217-a2707e
 - src-20261217-8cb88c
 - src-20261217-84ec8d
+- src-20261221-63bb0e
 data_quality: Seed card from Harmonic, pulled 2026-10-26. Already in SPC's pipeline deck spotlight pages; link that page.
 updated: '2026-10-26'
 ---

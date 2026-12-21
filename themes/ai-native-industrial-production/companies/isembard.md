@@ -95,6 +95,7 @@ sources:
 - src-20261128-a0b60d
 - src-20261214-9107a9
 - src-20261214-aa541c
+- src-20261221-3f4839
 data_quality: Headcount 66 per Tech.eu Aug 2026 vs 76 per Harmonic; total raised $59M = $9M seed + $50M A plus undisclosed debt for owned factories; Series A valuation not disclosed (Harmonic estimates ~$250M); seed investor 'Foreword Fund' appears as 'Forward Fund' in Resilience Media; owned vs franchised split of the 14 factories not disclosed.
 updated: '2026-10-23'
 ---

@@ -1,4 +1,4 @@
-# Index stats — Power and compute: the AI buildout bottleneck — 2026-12-20
+# Index stats — Power and compute: the AI buildout bottleneck — 2026-12-21
 
 - sources: 1558  | companies: 16 | people: 0
 

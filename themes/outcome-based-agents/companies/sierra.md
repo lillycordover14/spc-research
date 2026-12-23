@@ -113,6 +113,7 @@ sources:
 - src-20261216-699917
 - src-20261217-523f63
 - src-20261210-8bf125
+- src-20261222-0b796f
 data_quality: Benchmark card, unsourced. Fill stage, funding, pricing model and customers from sources; set model to outcome-priced only with a source.
 updated: '2026-10-29'
 ---

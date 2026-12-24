@@ -122,6 +122,11 @@ sources:
 - src-20261223-d90599
 - src-20261223-716ef4
 - src-20261221-ecfa08
+- src-20261224-3b7fc1
+- src-20261223-c64944
+- src-20261224-b787da
+- src-20261224-21cde7
+- src-20261224-db8f00
 data_quality: auto-created stub from src-20260617-3ab34f; fill layer/model/what
 updated: '2026-10-29'
 ---

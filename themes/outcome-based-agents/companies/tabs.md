@@ -360,6 +360,13 @@ sources:
 - src-20261222-a472ab
 - src-20261223-69f0fa
 - src-20261223-4b9a50
+- src-20261224-cd6d3c
+- src-20261224-9d3f59
+- src-20261224-2ab6da
+- src-20261223-8fbd86
+- src-20261224-796716
+- src-20261224-cdd8a5
+- src-20261224-f0db22
 data_quality: v7 card from filed sources 2026-10-29
 updated: '2026-10-29'
 ---

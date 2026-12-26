@@ -437,6 +437,8 @@ sources:
 - src-20261224-b9d43a
 - src-20261225-4ceaa8
 - src-20261224-c8bfc2
+- src-20261226-a7f05e
+- src-20261226-59a219
 data_quality: auto-created stub from src-20261029-5a2826; fill layer/model/what
 updated: '2026-10-29'
 ---

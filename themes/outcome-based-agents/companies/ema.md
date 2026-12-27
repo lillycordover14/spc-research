@@ -422,6 +422,9 @@ sources:
 - src-20261225-93e2d9
 - src-20261226-4c410c
 - src-20261224-e412d5
+- src-20261227-428417
+- src-20261227-d411ea
+- src-20261225-587504
 data_quality: Card made 2026-10-25 from insights/startup-landscape.md (funding source) plus case studies and interviews filed 2026-10-25. Domain shown only where seen on a source; n/v fields left blank.
 updated: '2026-10-25'
 ---

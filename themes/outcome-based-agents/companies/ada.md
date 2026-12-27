@@ -495,6 +495,9 @@ sources:
 - src-20261221-637cbc
 - src-20261214-48858d
 - src-20261226-3494c2
+- src-20261225-6c2d6f
+- src-20261227-0d53d4
+- src-20261223-f43c77
 data_quality: v7 card from filed sources 2026-10-29
 updated: '2026-10-29'
 ---

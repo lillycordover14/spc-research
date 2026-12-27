@@ -65,6 +65,9 @@ sources:
 - src-20261223-8511ff
 - src-20261224-efdd59
 - src-20261225-15d3b5
+- src-20261227-08b42c
+- src-20261223-c99d52
+- src-20261223-7432ba
 data_quality: stub from secondary blog [src-20261102-0100b1]; primary BusinessWire release not fetched; announcement date Nov 2 per blog vs 20261028 in BusinessWire URL; no volumes or contract values disclosed
 updated: '2026-11-09'
 ---

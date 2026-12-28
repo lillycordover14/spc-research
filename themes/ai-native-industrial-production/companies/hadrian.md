@@ -154,6 +154,8 @@ sources:
 - src-20261209-600ef5
 - src-20261210-6090d8
 - src-20261216-a1377d
+- src-20261226-2c5780
+- src-20261218-c6ddba
 data_quality: Slide 8 shows ~$1.6B Series C; TNW says valuation was ~$1.6B in Jan 2026 and Series C was $260M in Jul 2025 (equity+MS loan), so the $1.6B mark may be a Jan 2026 extension; unresolved. Series D $1.37B at $7.87B (Aug 2026) plus $360M revolver (Aug 17 2026). Headcount 643 from Harmonic; TNW says target 2,000 within a year. Casting/forging/additive claim in the old file is unsourced; sources only evidence CNC machining, inspection, scheduling and submarine assemblies. total_raised_usd from Harmonic, likely includes debt. Founded 2020 (Wikipedia) vs 2021 (TNW).
 updated: '2026-12-21'
 news_query: '"Hadrian" (factory OR manufacturing OR machining OR Lockheed OR "Chris Power" OR aerospace) -cyber -cybersecurity -testnet -wall'
@@ -185,6 +187,7 @@ Hadrian builds and runs highly automated factories that make precision metal com
 - Model is hybrid: parts sales plus factories-as-a-service for DoD [src-20250721-d99a2a]. Too large for an SPC entry; it is the benchmark for the financing stack (equity for software and people, bank debt for machines, government co-investment for segment plants) and the likely acquirer or partner for smaller names.
 
 ## Traction and signals
+- 2026-12-18: Founders Fund partner Delian Asparouhov (on TBPN) discloses Construct Capital (Fund I) took Hadrian's second seed tranche after multistage firms passed, and Commodity Capital's early second-tranche checks earned a tier-one-comparable allocation in the $1.6B Series D [src-20261218-c6ddba].
 - 2026-12-16: Chris Power warns on X that multiple unauthorized, AI-generated SPVs claiming 0/0 fees are being shopped to family offices/LPs with no cap table rights [src-20261216-a1377d]
 - 2026-12-10: Brad Barbin (founder/chairman of open-source manufacturing ERP/MES/QMS Carbon) announced he is joining Hadrian instead of scaling his own agentic fab startup, noting AI agents solved CAD/ERP/BoM sourcing in <24h but cannot bypass steel supply squeezes, capital equipment lead times, or factory hiring [src-20261210-6090d8]
 - 2026-12-08: [mention: Katherine Boyle] praises Power and Hadrian on X [src-20261209-600ef5]

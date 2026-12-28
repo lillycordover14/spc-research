@@ -10,6 +10,7 @@ Promote with `make new-company name="..."` once there are 2 independent sources 
 - 2026-10-22 | Rangeview | casting | Printed-mold autonomous investment-casting foundry, El Segundo; Kratos/Navy work | Seed $4.2M Dec 2022 [src-20260923-3ab808] | claude
 
 ## From sweeps
+- 2026-12-28 | Sunrise Robotics | factory-ai | Slovenia-based autonomous dual-arm robotic cells for high-mix European factories (auto, defense, machine-building); $40M Series A led by Atomico (Dec 1, 2026); claims 18+ months in customer factories, 60+ staff; non-US software/cell enabler comp | [src-20261201-d4fcbf] | grokbot
 - 2026-11-30 | OSH Cut | fabrication | Bootstrapped instant-quote sheet-metal owner-operator, Spanish Fork UT; quotes 16,000 part numbers/week with zero quoting staff; publishes MCP/agent-ordering vision; stage to verify (seed-D rule, may be unfunded) | [src-20261015-0154f2] | grokbot
 - 2026-11-30 | Fabworks | fabrication | Instant-quote sheet-metal lane, Ventura CA, online since Apr 2023; assembly welding 'coming soon'; stage to verify | [src-20261015-0154f2] | grokbot
 - 2026-11-30 | finalREV | precision-parts | Instant-quote CNC lane, Berkeley CA (STEP only, 3-axis and small mill-turn, same-day Bay Area); founder ran in-house manufacturing at Neuralink; stage to verify | [src-20261015-0154f2] | grokbot

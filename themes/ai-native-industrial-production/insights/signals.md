@@ -3,6 +3,13 @@
 Dated, newest first, one line each, source id at the end. Funding, hires, contracts, plants, policy. No "no news" lines.
 Agent appends here on every sweep; weekly synthesis rolls these up. Lines marked [Harmonic] have no document source yet.
 
+- 2026-12-27 — SendCutSend: CEO Jim Belosic says one-shot AI CAM + machining runs 50-100 simple parts/day (company's own claim), while complex 14-hr 2-op CNC geometry breaks website instant quoter (~$7-9k qty-1) [src-20261227-0b383f]
+- 2026-12-26 — [mention: Zane Hengsperger] Atomic Industries / SendCutSend / Hadrian / Amca / RMFG / Westmag / Twentyfour26: named among 17 US factory builders; separately flags Novelis Bay Minette first aluminum ingots (Dec 21, 600 kt/yr, Q2 2027) and tacit yield knowledge gap (X) [src-20261226-2c5780]
+- 2026-12-22 — Ryerson (incumbent): Form 8-K names EVP Andrew S. Greiff as COO effective Jan 1, 2027; Richard T. Marabito remains President; Lead Independent Director Court D. Carruthers retiring Feb 25, 2027 [src-20261222-49e140]
+- 2026-12-21 — CSIS Industrial Base Trends 2026 (2015-2025 FPDS): defense obligations +130%, defense product spend +36% (2020-2025) to >$250B, but total contractors fell ~40% and new DIB entrants fell 40% (~8,000 to ~4,800, rebounding from ~4,000 in 2022); production OTAs nearly 4x since 2020, Big 5 primes still >30% [src-20261221-b6f89d]
+- 2026-12-18 — [mention: Delian Asparouhov] Hadrian / Vertical Labs: on TBPN predicts 2027 factory-floor AI inflection; cites Vertical Labs; discloses Construct Capital (Fund I) took Hadrian's 2nd seed tranche and Commodity Capital won tier-one-comparable $1.6B Series D allocation [src-20261218-c6ddba]
+- 2026-12-07 — PwC Physical AI & Robotics Survey (>1,000 US mfg decision-makers): 74% expect optimized adaptive robotics within 5 years vs 4% today (29% enterprise standards, 28% converged IT/OT data, 83% delayed by vendor uncertainty, 78% wait-and-see) [src-20261207-df84ad]
+- 2026-12-01 — Sunrise Robotics (candidate): Slovenia-based dual-arm autonomous factory robotic cell startup raised $40M Series A led by Atomico; claims 18+ months in customer factories, 60+ staff [src-20261201-d4fcbf]
 - 2026-12-21 — Nox Metals: launched 'next size up' live-inventory instant quoting on noxmetals.com and mandatory phone signup for human-in-the-loop sales calls (Hengsperger on X) [src-20261221-489ea9]
 - 2026-12-17 — Nucor (incumbent): Q4 2026 EPS guided to $6.70-$6.80 vs $5.80 Q3 and $1.64 Q4 2025; steel mills up on higher ASP; 2027 demand led by data centers, energy/transport infra, advanced manufacturing [src-20261217-c93de5]
 - 2026-12-17 — SendCutSend: first parts cut at new PA facility (Dec 17); producing 200-300 lbs/hr of 6061 aluminum chips (Belosic on X) [src-20261217-4d0968]

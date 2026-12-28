@@ -104,6 +104,8 @@ sources:
 - src-20261217-4d0968
 - src-20261219-4d8ef4
 - src-20261215-a5789b
+- src-20261227-0b383f
+- src-20261226-2c5780
 data_quality: 'Round is the first institutional round (May 2026), no series letter in press; slide 8 calls it Series B, Harmonic Series A. Total raised $116M = $110M + $6M friends-and-family per press; Harmonic shows $117.89M. Press says founded by two software engineers but names only Belosic; second co-founder not identified in sources. $140M revenue run rate comes from a deleted Turner Novak post via Traders Union; low confidence. 2026-12-07: Arena reports a Series B of ''another 140 million'' at $2.1B led by Spark (CRV, MHS, Sequoia, Paradigm), no date given; total_raised = $116M + $140M, derived; headcount ''almost 800'' [src-20261207-4b979f].'
 updated: '2026-12-21'
 ---
@@ -121,6 +123,7 @@ SendCutSend (Reno, founded 2018) is an instant-quote online metal parts service 
 Belosic argues "software first" is a VC trap, which is the counterpoint to the software-first model in our taxonomy [src-20260624-3dc6f7].
 
 ## Traction and signals
+- 2026-12-27: CEO Jim Belosic states SendCutSend runs one-shot AI CAM and machining on 50-100 simple parts/day (company's own claim), while noting a complex 14-hour, 2-op CNC part broke the website instant quoter (~$7-9k qty-1 estimate) [src-20261227-0b383f].
 - 2026-12-17: Belosic on X: first parts cut at new Pennsylvania facility (Dec 17); generating 200-300 lbs/hr of 6061 aluminum chips and seeking in-house remelting to ingot (Dec 20) [src-20261217-4d0968]
 - 2026-12-13: [mention: Edward Mehr] cites SendCutSend as the model for quick-turn prototypes, contrasting Machina's mid-volume focus [src-20261213-d5f855]
 - 2026-12-10: Belosic on X: weighing a nine-figure investment in Georgia, says state economic development is not responding [src-20261210-0edfd2]

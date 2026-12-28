@@ -1,4 +1,4 @@
-# Index stats — Outcome-based agents and agentic orchestration — 2026-12-27
+# Index stats — Outcome-based agents and agentic orchestration — 2026-12-28
 
 - sources: 8675  | companies: 115 | people: 0
 

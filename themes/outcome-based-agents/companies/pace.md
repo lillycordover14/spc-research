@@ -666,6 +666,15 @@ sources:
 - src-20261226-96a57e
 - src-20261227-f81afb
 - src-20261226-849a27
+- src-20261228-7f7775
+- src-20261228-4954f9
+- src-20261228-1ba3a0
+- src-20261227-ad83fd
+- src-20261228-382ff8
+- src-20261228-a4ba7d
+- src-20261228-ef56ea
+- src-20261228-0b2875
+- src-20261228-36adf8
 data_quality: Card made 2026-10-25 from insights/startup-landscape.md (funding source) plus case studies and interviews filed 2026-10-25. Domain shown only where seen on a source; n/v fields left blank.
 updated: '2026-10-29'
 ---
